@@ -12,3 +12,7 @@ sudo ufw allow mysql
 systemctl start mysql
 systemctl enable mysql
 /usr/bin/mysql -u root -p
+
+```PhpMyadmin
+sudo apt-get update
+sudo apt-get install phpmyadmin
